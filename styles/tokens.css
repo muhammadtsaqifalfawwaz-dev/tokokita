@@ -1,0 +1,74 @@
+:root {
+  /* Brand & Accent */
+  --brand-primary: #00a99d;
+  --brand-primary-hover: #009489;
+  --brand-dark: #006a62;
+  --brand-darker: #003733;
+  --brand-ink: #00201d;
+  --brand-soft: #e6f4f0;
+  --brand-border: #d7e5e2;
+
+  /* Surfaces */
+  --bg-page: #f5f7f8;
+  --bg-card: #ffffff;
+  --bg-subtle: #f5f7f8;
+  --bg-overlay: rgba(17, 30, 28, 0.55);
+  --bg-outer: #e9eff1;
+
+  /* Text */
+  --text-primary: #1f2933;
+  --text-secondary: #404754;
+  --text-muted: #687385;
+  --text-inverse: #ffffff;
+
+  /* Status & Promo */
+  --promo-red: #e53935;
+  --promo-red-soft: #ffedea;
+  --promo-red-text: #690006;
+  --promo-amber: #ffc107;
+  --promo-amber-soft: #ffefd4;
+  --promo-amber-text: #261a00;
+  --success: #00875a;
+
+  /* Borders & Shadows */
+  --border-subtle: #d7e5e2;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-shell: 0 12px 40px rgba(0, 32, 29, 0.12);
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-display: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html[data-theme="dark"] {
+  --brand-soft: #103834;
+  --brand-border: #234945;
+
+  --bg-page: #0d1514;
+  --bg-card: #152120;
+  --bg-subtle: #1c2c2a;
+  --bg-outer: #070c0b;
+
+  --text-primary: #eef4f3;
+  --text-secondary: #b4c2c0;
+  --text-muted: #869694;
+
+  --promo-red-soft: #3a1818;
+  --promo-red-text: #ffb4ab;
+  --promo-amber-soft: #362908;
+  --promo-amber-text: #ffe082;
+
+  --border-subtle: #234945;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-shell: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
