@@ -2,7 +2,10 @@ import json
 import os
 import sqlite3
 
-DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tokokita.db")
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/tokokita.db"
+else:
+    DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "tokokita.db")
 
 
 def get_conn():
